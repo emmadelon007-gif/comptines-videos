@@ -1,0 +1,84 @@
+{
+ "status": "completed",
+ "completed": 1,
+ "total": 1,
+ "results": [
+  {
+   "user_email": "korfi.durable@gmail.com",
+   "profile_username": "youpi-karaoke",
+   "platform": "youtube",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-11-27T14:40:19.709Z"
+   },
+   "success": true,
+   "platform_post_id": "iLV5_sdJ_8k",
+   "post_url": "https://www.youtube.com/watch?v=iLV5_sdJ_8k",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 30938145,
+   "post_title": "Savez-vous planter les choux ? | Comptine karaoké pour enfants",
+   "post_caption": "Plante des choux avec Prune la taupe et Bertin l'escargot dans leur potager ! Avec la main, le pied, le coude, le genou et le nez... et une averse de printemps qui réveille les choux. Comptine traditionnelle française, paroles en karaoké, version instrumentale avec un arrangement original.",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "curl",
+   "client_version": "8.18.0",
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "duration": 109.267,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "thumbnail_set": false,
+   "thumbnail_error": "Cannot set custom thumbnail: Your YouTube account may not be verified or you lack permission. To upload custom thumbnails, verify your account at https://www.youtube.com/verify",
+   "warnings": [
+    "Custom thumbnail was not applied: Cannot set custom thumbnail: Your YouTube account may not be verified or you lack permission. To upload custom thumbnails, verify your account at https://www.youtube.com/verify"
+   ],
+   "request_id": "youpi-2026-11-27-savez-vous-planter-les-choux",
+   "request_id_logs": "youpi-2026-11-27-savez-vous-planter-les-choux",
+   "job_id": "bebab99d55e3406488054cdb9c61b119",
+   "request_total_platforms": 1
+  }
+ ],
+ "external_id": null,
+ "last_update": {
+  "$date": "2026-11-27T14:40:19.709Z"
+ },
+ "request_id": "youpi-2026-11-27-savez-vous-planter-les-choux",
+ "http": "200",
+ "curl_erreur": "",
+ "curl_code": 0,
+ "envoi": {
+  "success": true,
+  "message": "Upload queued successfully in the durable worker.",
+  "request_id": "youpi-2026-11-27-savez-vous-planter-les-choux",
+  "total_platforms": 1,
+  "job_id": "bebab99d55e3406488054cdb9c61b119",
+  "http": "200",
+  "curl_erreur": "",
+  "curl_code": 0
+ },
+ "fiche": {
+  "video": "videos/savez-vous-planter-les-choux.mp4",
+  "miniature": "videos/savez-vous-planter-les-choux.jpg",
+  "titre": "Savez-vous planter les choux ? | Comptine karaoké pour enfants",
+  "description": "Plante des choux avec Prune la taupe et Bertin l'escargot dans leur potager ! Avec la main, le pied, le coude, le genou et le nez... et une averse de printemps qui réveille les choux. Comptine traditionnelle française, paroles en karaoké, version instrumentale avec un arrangement original.",
+  "tags": [
+   "comptine",
+   "karaoké",
+   "savez-vous planter les choux",
+   "chanson pour enfants"
+  ],
+  "visibilite": "public",
+  "categorie": "1"
+ }
+}
