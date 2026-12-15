@@ -1,0 +1,87 @@
+{
+ "status": "completed",
+ "completed": 1,
+ "total": 1,
+ "results": [
+  {
+   "user_email": "korfi.durable@gmail.com",
+   "profile_username": "youpi-karaoke",
+   "platform": "youtube",
+   "media_type": "video",
+   "upload_timestamp": {
+    "$date": "2026-12-15T11:05:26.782Z"
+   },
+   "success": true,
+   "platform_post_id": "M-9Iosrshs0",
+   "post_url": "https://www.youtube.com/watch?v=M-9Iosrshs0",
+   "error_message": null,
+   "error_signature": null,
+   "error_code": null,
+   "failure_stage": null,
+   "media_size_bytes": 39373906,
+   "post_title": "Mon beau sapin | Chanson de Noël en karaoké pour enfants",
+   "post_caption": "Pico le petit sapin garde sa parure verte tout l'hiver ! Avec Noisette l'écureuil, Barnabé l'ourson et Plume le rouge-gorge, il descend la montagne en luge, se fait décorer au chalet, puis retourne au sommet sous une aurore boréale. Les trois couplets en karaoké, version instrumentale (sans voix) avec un arrangement original. Mélodie populaire allemande (O Tannenbaum), paroles françaises de Laurent Delcasso (1856), domaine public.",
+   "is_async": true,
+   "dashboard": false,
+   "source": "api",
+   "client": "curl",
+   "client_version": "8.18.0",
+   "video_was_transcoded": false,
+   "changes": [],
+   "prevalidation_metadata": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "duration": 116.374,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+   },
+   "target_linkedin_page_id": null,
+   "thumbnail_set": false,
+   "thumbnail_error": "Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel.",
+   "thumbnail_youtube_reason": "forbidden",
+   "thumbnail_youtube_message": "The thumbnail can't be set for the specified video. The request might not be properly authorized.",
+   "warnings": [
+    "Custom thumbnail was not applied: Cannot set custom thumbnail: this YouTube channel is not allowed to use custom thumbnails yet. This is a permission of the YouTube channel, not of Upload-Post, and reconnecting the account will not fix it. Verify the channel with a phone number at https://www.youtube.com/verify: in the YouTube Data API, the channel's status.longUploadsStatus must be 'allowed' ('eligible' means it is not verified yet). It also fails while the channel has an active Community Guidelines strike, or when the connected Google account does not own the channel."
+   ],
+   "request_id": "youpi-2026-12-15-mon-beau-sapin",
+   "request_id_logs": "youpi-2026-12-15-mon-beau-sapin",
+   "job_id": "350b1d16dd3d455886a32767e8f27031",
+   "request_total_platforms": 1
+  }
+ ],
+ "external_id": null,
+ "last_update": {
+  "$date": "2026-12-15T11:05:26.782Z"
+ },
+ "request_id": "youpi-2026-12-15-mon-beau-sapin",
+ "http": "200",
+ "curl_erreur": "",
+ "curl_code": 0,
+ "envoi": {
+  "success": true,
+  "message": "Upload queued successfully in the durable worker.",
+  "request_id": "youpi-2026-12-15-mon-beau-sapin",
+  "total_platforms": 1,
+  "job_id": "350b1d16dd3d455886a32767e8f27031",
+  "http": "200",
+  "curl_erreur": "",
+  "curl_code": 0
+ },
+ "fiche": {
+  "video": "videos/mon-beau-sapin.mp4",
+  "miniature": "videos/mon-beau-sapin.jpg",
+  "titre": "Mon beau sapin | Chanson de Noël en karaoké pour enfants",
+  "description": "Pico le petit sapin garde sa parure verte tout l'hiver ! Avec Noisette l'écureuil, Barnabé l'ourson et Plume le rouge-gorge, il descend la montagne en luge, se fait décorer au chalet, puis retourne au sommet sous une aurore boréale. Les trois couplets en karaoké, version instrumentale (sans voix) avec un arrangement original. Mélodie populaire allemande (O Tannenbaum), paroles françaises de Laurent Delcasso (1856), domaine public.",
+  "tags": [
+   "comptine",
+   "karaoké",
+   "mon beau sapin",
+   "chanson de noël",
+   "chanson pour enfants"
+  ],
+  "visibilite": "public",
+  "categorie": "1"
+ }
+}
