@@ -101,6 +101,7 @@ for s in E['sections']:
         if s.get('strum'): strum(tb, ch, tr, s['strum'])
         if s.get('basse'): bassline(tb, ch, tr, s['basse'])
         percs(tb, s.get('shaker'), s.get('taps'), s.get('kick'))
+    for t, f, g in s.get('frappes', []): add(perc_bus, wood(f), (t0 + t) * B, g, pan=.3 if f > 800 else -.3)   # claquements de bois : [temps, hauteur Hz, volume]
     if s.get('fin'):
         tb = t0 + (s['mesures'] - 1) * BAR; ch = acc[(s['mesures'] - 1) % len(acc)]; r, mi = parse(ch)
         base = 62 - 2 + r if False else 60 + r
